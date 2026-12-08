@@ -1,3 +1,7 @@
+---
+title: Choose output fields and export columns in Python, from JSON
+---
+
 # pyprojection
 
 **Output shapes as values: which fields, under which names, computed how.**
