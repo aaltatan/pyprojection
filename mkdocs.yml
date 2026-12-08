@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/pyprojection/
 repo_url: https://github.com/aaltatan/pyprojection
 repo_name: aaltatan/pyprojection
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-only
+copyright: MIT
 
 theme:
   name: material

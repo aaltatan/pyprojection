@@ -1,12 +1,12 @@
 [project]
 name = "pyprojection"
-version = "0.1.3"
+version = "0.1.4"
 description = "Output shapes as values: which fields, under which names, computed how; definable as JSON."
 readme = "README.md"
 authors = [
     { name = "aaltatan", email = "a.altatan@gmail.com" }
 ]
-license = "GPL-3.0-only"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "pyvocabulary>=0.1.3",

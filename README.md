@@ -364,4 +364,4 @@ for registries, JSON Schemas and JSON-path errors.
 
 ## License
 
-GPL-3.0-only.
+MIT. See [LICENSE](LICENSE).
